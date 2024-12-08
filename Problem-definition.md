@@ -172,3 +172,116 @@
 	</table>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html>
+<head>
+	3.4 Identifying Constraints
+</head>
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><google-sheets-html-origin style="color: rgb(0, 0, 0); font-size: medium; font-weight: 400; text-align: start;"><table xmlns="http://www.w3.org/1999/xhtml" cellspacing="0" cellpadding="0" dir="ltr" border="1" data-sheets-root="1" data-sheets-baot="1" style="table-layout: fixed; font-size: 10pt; font-family: Arial; width: 0px; border: none;"><colgroup><col width="398"><col width="455"></colgroup>
+		<tbody><tr style="height: 21px;">			<td><a class="in-cell-link" href="http://SI.NO" target="_blank">SL.NO</a></td>
+				<td>CONSTRAINTS</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">1</td>
+				<td>The device must be weigh less than 4kg</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">2</td>
+				<td>The dimensions should be 1.5ft*1.5ft*1.5ft</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">3</td>
+				<td>The cost must be less than Rs4000</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">4</td>
+				<td>The size of the arrow should be less than 5inch</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">5</td>
+				<td>The device must shoot at most 5 arrows per minute</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">6</td>
+				<td>5MP camera specification is desired</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">7</td>
+				<td>DC motor of 12-24 volts should be used</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 11pt; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">8</td>
+				<td>Maximum angle range be less than 90◦</td>
+			</tr>
+		</tbody></table></google-sheets-html-origin></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr><td style="background-color: rgb(255, 255, 255); padding: 5px; border-width: 1px; border-style: solid; border-color: rgb(179, 173, 173); color: rgb(49, 48, 48);">&nbsp;</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><span style="color: rgb(28, 69, 135); font-family: docs-Calibri; font-size: 15px; font-style: normal; font-weight: 400; text-align: left; white-space-collapse: preserve; background-color: rgb(255, 255, 255);">PROBLEM DEFINITION 1.2</span></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>&nbsp;<span style="color: rgb(102, 0, 0); font-family: docs-Calibri; font-style: normal; font-weight: 400; text-align: left; white-space-collapse: preserve; background-color: rgb(242, 221, 204);">Design a lightweight, compact, and portable semiautomatic arrow-firing device with a total weight of under 4 kg and dimensions within 1.5 ft × 1.5 ft × 1.5 ft. The device should be user-friendly, convenient to operate, and capable of accurately identifying, aiming at, and hitting targets. It must fire arrows sequentially with high precision and be constructed from long-lasting materials. The production cost should not exceed ₹4000, ensuring affordability without compromising quality or performance</span></td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+	3.5 Establishing the Functions
+</head>
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><google-sheets-html-origin style="color: rgb(0, 0, 0); font-size: medium; font-weight: 400; text-align: start;"><table xmlns="http://www.w3.org/1999/xhtml" cellspacing="0" cellpadding="0" dir="ltr" border="1" data-sheets-root="1" data-sheets-baot="1" style="table-layout: fixed; font-size: 10pt; font-family: Arial; width: 0px; border: none;"><colgroup><col width="398"><col width="455"></colgroup>
+		<tbody><tr style="height: 21px;">			<td><span style="font-size: 11pt; font-family: Calibri, Arial; font-weight: normal; font-style: normal; text-decoration-line: underline; text-decoration-skip-ink: none; color: rgb(17, 85, 204);"><a class="in-cell-link" target="_blank" href="http://si.no/">SI.NO</a></span><span style="font-size: 11pt; font-family: Calibri, Arial; font-weight: normal; font-style: normal;"></span></td>
+				<td>FUNCTIONS</td>
+			</tr><tr style="height: 21px;">			<td>1</td>
+				<td>It should fire the arrows accurately with precision</td>
+			</tr><tr style="height: 21px;">			<td>2</td>
+				<td>It should be able to adjust the range and distance</td>
+			</tr><tr style="height: 21px;">			<td>3</td>
+				<td>It should be able to adjust the speed of firing the arrows</td>
+			</tr><tr style="height: 21px;">			<td>4</td>
+				<td>It should have locking mechanism and should guard the user</td>
+			</tr>
+		</tbody></table></google-sheets-html-origin></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr><td style="background-color: rgb(255, 255, 255); padding: 5px; border-width: 1px; border-style: solid; border-color: rgb(179, 173, 173); color: rgb(49, 48, 48);"><br></td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+	
+</head>
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><span data-sheets-root="1" style="font-style: normal; font-weight: normal; text-align: start; font-size: 11pt; font-family: Calibri, Arial; color: rgb(28, 69, 135);">PROBLEM DEFINITION 1.3</span></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td><span style="color: rgb(102, 0, 0); font-family: docs-Calibri; font-style: normal; font-weight: 400; text-align: left; white-space-collapse: preserve; background-color: rgb(242, 221, 204);">Design a compact, lightweight, and portable semi-automatic arrow-firing device that emphasizes precision, safety, and user convenience. The device should utilize a feasible and efficient firing mechanism capable of sequential arrow discharge with accuracy and adjustable range, distance, and firing speed. Safety is paramount, requiring a robust locking mechanism to prevent accidental firing and secure the arrow until launch, along with protective measures to shield the user from injury during loading and operation. Constructed from durable, lightweight materials, the device must weigh no more than 4 kg and fit within dimensions of 1.5 ft × 1.5 ft × 1.5 ft. Additionally, the cost of production should not exceed ₹4,000, and it should accommodate arrows shorter than 5 inches while maintaining consistent precision and ease of use.</span></td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
