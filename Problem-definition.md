@@ -110,3 +110,43 @@
 	</table>
 </body>
 </html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	3.3 Identifying client's objectives
+</head>
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><google-sheets-html-origin><table xmlns="http://www.w3.org/1999/xhtml" cellspacing="0" cellpadding="0" dir="ltr" border="1" data-sheets-root="1" data-sheets-baot="1" style="table-layout: fixed; font-size: 10pt; font-family: Arial; width: 0px; border: none;"><colgroup><col width="398"><col width="455"></colgroup>
+		<tbody><tr style="height: 21px;">			<td><a class="in-cell-link" href="http://SL.NO" target="_blank">SI.NO</a></td>
+				<td>OBJECTIVES</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);"></td>
+				<td>Machine should be semiautomatic</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">2</td>
+				<td>It should be user-friendly, easy to use , accessible and convenient</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">3</td>
+				<td>It should be portable</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">4</td>
+				<td>it should be done using lightweight and longlasting materials</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">5</td>
+				<td>It should have a feasible mechanism</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">6</td>
+				<td>it shouldn't have any wheels</td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); overflow: hidden; padding: 5px; font-family: Calibri; font-size: 12pt; font-weight: normal; text-align: right; background-color: rgb(255, 255, 255); color: rgb(49, 48, 48);">7</td><td style="border: 1px solid rgb(179, 173, 173); overflow: visible; font-family: Calibri; font-size: 12pt; font-weight: normal; background-color: rgb(255, 255, 255); padding: 5px; color: rgb(49, 48, 48);"><div style="text-wrap-mode: nowrap; overflow: hidden; position: relative; width: 565px; left: 3px;"><div style="float: left;">it should have safety mechanism like holding the arrow using hunt jaws</div></div></td>
+			</tr><tr style="height: 21px;"><td style="border: 1px solid rgb(179, 173, 173); color: rgb(49, 48, 48); font-weight: 400; text-align: start; overflow: hidden; padding: 5px; background-color: rgb(255, 255, 255);"></td>
+			</tr>
+		</tbody></table></google-sheets-html-origin></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr><td style="background-color: rgb(255, 255, 255); padding: 5px; border-width: 1px; border-style: solid; border-color: rgb(179, 173, 173); color: rgb(49, 48, 48);">&nbsp;</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
