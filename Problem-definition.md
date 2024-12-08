@@ -150,3 +150,25 @@
 	</table>
 </body>
 </html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	
+</head>
+<body>
+	<table>
+		<thead>
+			<tr>
+				<th><span style="color: rgb(255, 153, 0); font-family: Arial; font-size: 21px; font-style: normal; font-weight: 700; white-space-collapse: preserve; background-color: rgb(255, 255, 255);">Problem Definition</span></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td><span data-sheets-root="1" style="font-style: normal; font-weight: normal; text-align: start; font-size: 12pt; font-family: Calibri, Arial; color: rgb(28, 69, 135);">PROBLEM DEFINITION 1.1:<br></span><span style="color: rgb(102, 0, 0); font-family: docs-Calibri; font-style: normal; font-weight: 400; text-align: left; white-space-collapse: preserve; background-color: rgb(242, 221, 204);">Design a compact, lightweight, and transportable semiautomatic arrow-firing device using durable materials like aluminum or carbon fiber. Incorporate a feasible mechanism for smooth arrow loading and firing, along with a spring or elastic reset system. Ensure accurate targeting with an adjustable sight or laser, paired with an ergonomic grip for stability. Include a user-friendly arrow magazine for quick reloading and a foldable design for easy transport. Add safety locks and weather-resistant finishes for reliability and long-term use.</span>&nbsp;</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
