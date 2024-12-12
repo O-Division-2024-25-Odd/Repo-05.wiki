@@ -1,2 +1,2 @@
 # Circuit diagram
-![Screenshot 2024-12-09 114934](https://github.com/user-attachments/assets/1bff8578-fef2-4136-8f29-ad011b7b9518)
+![Screenshot 2024-12-12 114024](https://github.com/user-attachments/assets/9d91fc64-f813-4d8c-8ca8-389da69efe99)
