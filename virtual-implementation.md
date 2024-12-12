@@ -1,2 +1,14 @@
-# Circuit diagram
-![Screenshot 2024-12-12 114024](https://github.com/user-attachments/assets/9d91fc64-f813-4d8c-8ca8-389da69efe99)
+
+
+# 6.1 2D Sketches
+
+# 6.2 3D Modelling
+
+# 6.3 Circuit Diagram
+
+# 6.4 Flow Chart
+ 
+![START](https://github.com/user-attachments/assets/51c2e76a-9239-4a21-8553-2995320dca15)
+
+
+# 6.5 Bill Of Materials
